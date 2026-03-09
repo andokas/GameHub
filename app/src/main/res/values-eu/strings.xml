@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GameHub</string>
+    <string name="splash_subtitle">Zure bideojokoen liburutegia</string>
+
+    <string name="nav_open">Ireki menua</string>
+    <string name="nav_close">Itxi menua</string>
+    <string name="nav_collection">Nire Bilduma</string>
+    <string name="nav_backlog">Backlog</string>
+    <string name="nav_stats">Estatistikak</string>
+    <string name="nav_export">Esportatu fitxategira</string>
+    <string name="nav_language">Hizkuntza</string>
+    <string name="nav_settings">Ezarpenak</string>
+    <string name="nav_header_collection">Bilduma: %d</string>
+    <string name="nav_header_backlog">Backlog: %d</string>
+
+    <string name="field_title">Izenburua *</string>
+    <string name="field_platform">Plataforma</string>
+    <string name="field_genre">Generoa</string>
+    <string name="field_developer">Garatzailea</string>
+    <string name="field_year">Argitalpen urtea</string>
+    <string name="field_rating">Balorazioa</string>
+    <string name="field_status">Egoera</string>
+    <string name="field_completed">Osatua</string>
+    <string name="field_notes">Oharrak</string>
+
+    <string name="hint_title">Adib: The Legend of Zelda</string>
+    <string name="hint_platform">Adib: PS5, PC, Switch…</string>
+    <string name="hint_genre">Adib: RPG, Ekintza…</string>
+    <string name="hint_developer">Adib: Nintendo</string>
+    <string name="hint_year">Adib: 2023</string>
+    <string name="hint_notes">Gehitu ohar pertsonalak…</string>
+
+    <string name="status_collection">Bilduma</string>
+    <string name="status_backlog">Backlog</string>
+    <string-array name="status_options">
+        <item>Bilduma</item>
+        <item>Backlog</item>
+    </string-array>
+
+    <string name="btn_save">Gorde</string>
+    <string name="option_edit">Editatu</string>
+    <string name="option_delete">Ezabatu</string>
+    <string name="option_search_web">Bilatu webean</string>
+    <string name="option_move_backlog">Mugitu Backlog-era</string>
+    <string name="option_move_collection">Mugitu Bildumara</string>
+    <string name="option_mark_playing">Markatu osatuta bezala</string>
+    <string name="search_web">Web</string>
+    <string name="share">Partekatu</string>
+    <string name="view">Ikusi</string>
+    <string name="close">Itxi</string>
+    <string name="cancel">Utzi</string>
+    <string name="completed">Osatua</string>
+    <string name="fab_add_game">Gehitu jokoa</string>
+
+    <string name="game_added">Jokoa gehitu da!</string>
+    <string name="game_updated">Jokoa eguneratu da</string>
+    <string name="game_completed_toast">Jokoa osatuta dagoela markatu da! 🎮</string>
+    <string name="empty_list">Ez dago jokorik hemen oraindik.\nSakatu + bat gehitzeko.</string>
+    <string name="error_title_required">Izenburua beharrezkoa da</string>
+    <string name="add_game">Gehitu jokoa</string>
+    <string name="edit_game">Editatu jokoa</string>
+
+    <string name="delete_title">Ezabatu jokoa</string>
+    <string name="delete_message">\"%s\" ezabatu? Ekintza hau ezin da desegin.</string>
+    <string name="delete_yes">Ezabatu</string>
+
+    <string name="exit_title">Irten</string>
+    <string name="exit_message">Ziur GameHub-etik irten nahi duzula?</string>
+    <string name="exit_yes">Irten</string>
+
+    <string name="select_language">Hautatu hizkuntza</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_english">English</string>
+    <string name="lang_basque">Euskara</string>
+
+    <string name="notification_channel_desc">GameHub jakinarazpenak</string>
+    <string name="notification_title_added">Jokoa gehitu da</string>
+    <string name="notification_added_collection">\"%s\" zure bildumara gehitu da</string>
+    <string name="notification_added_backlog">\"%s\" zure backlog-era gehitu da</string>
+    <string name="notification_title_completed">Jokoa osatu da!</string>
+    <string name="notification_completed">\"%s\" osatu duzu. Zorionak!</string>
+    <string name="notification_title_export">Esportazioa osatu da</string>
+    <string name="notification_exported">%d joko esportatu dira fitxategira</string>
+
+    <string name="export_success_title">Esportazioa arrakastatsua</string>
+    <string name="export_success_message">%d joko ondo esportatu dira</string>
+    <string name="export_error">Errorea jokoak esportatzerakoan</string>
+    <string name="export_file_title">Fitxategiaren edukia</string>
+
+    <string name="stats_title">Zure estatistikak</string>
+    <string name="stat_collection">🎮 Bilduma\n%d joko</string>
+    <string name="stat_backlog">📋 Backlog\n%d joko</string>
+    <string name="stat_completed">✅ Osatuak\n%d joko</string>
+    <string name="stat_total">📊 Guztira\n%d joko</string>
+
+    <string name="search_hint">Bilatu jokoak…</string>
+
+    <string name="share_text">%s %s-n jolasten ari naiz. %s/10 puntuazio ematen diot. Gomendatzen dizuet! #GameHub</string>
+    <string name="share_via">Partekatu honen bidez</string>
+
+    <string name="pref_show_rating_title">Erakutsi balorazioa zerrendan</string>
+    <string name="pref_show_rating_summary">Balorazio barra erakusten du txarteletan</string>
+    <string name="pref_show_developer_title">Erakutsi garatzailea zerrendan</string>
+    <string name="pref_show_developer_summary">Garatzailea erakusten du txarteletan</string>
+    <string name="pref_category_display">Bistaratzea</string>
+
+    <string name="select_game_to_view">Hautatu joko bat bere xehetasunak ikusteko</string>
+</resources>

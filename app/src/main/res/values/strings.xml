@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GameHub</string>
+    <string name="splash_subtitle">Tu biblioteca de videojuegos</string>
+
+    <!-- Navigation -->
+    <string name="nav_open">Abrir menú</string>
+    <string name="nav_close">Cerrar menú</string>
+    <string name="nav_collection">Mi Colección</string>
+    <string name="nav_backlog">Backlog</string>
+    <string name="nav_stats">Estadísticas</string>
+    <string name="nav_export">Exportar a fichero</string>
+    <string name="nav_language">Idioma</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="nav_header_collection">Colección: %d</string>
+    <string name="nav_header_backlog">Backlog: %d</string>
+
+    <!-- Fields -->
+    <string name="field_title">Título *</string>
+    <string name="field_platform">Plataforma</string>
+    <string name="field_genre">Género</string>
+    <string name="field_developer">Desarrollador</string>
+    <string name="field_year">Año de lanzamiento</string>
+    <string name="field_rating">Puntuación</string>
+    <string name="field_status">Estado</string>
+    <string name="field_completed">Completado</string>
+    <string name="field_notes">Notas</string>
+
+    <!-- Hints -->
+    <string name="hint_title">Ej: The Legend of Zelda</string>
+    <string name="hint_platform">Ej: PS5, PC, Switch…</string>
+    <string name="hint_genre">Ej: RPG, Acción…</string>
+    <string name="hint_developer">Ej: Nintendo</string>
+    <string name="hint_year">Ej: 2023</string>
+    <string name="hint_notes">Añade notas personales…</string>
+
+    <!-- Status -->
+    <string name="status_collection">Colección</string>
+    <string name="status_backlog">Backlog</string>
+    <string-array name="status_options">
+        <item>Colección</item>
+        <item>Backlog</item>
+    </string-array>
+
+    <!-- Buttons -->
+    <string name="btn_save">Guardar</string>
+    <string name="option_edit">Editar</string>
+    <string name="option_delete">Eliminar</string>
+    <string name="option_search_web">Buscar en web</string>
+    <string name="option_move_backlog">Mover a Backlog</string>
+    <string name="option_move_collection">Mover a Colección</string>
+    <string name="option_mark_playing">Marcar como completado</string>
+    <string name="search_web">Web</string>
+    <string name="share">Compartir</string>
+    <string name="view">Ver</string>
+    <string name="close">Cerrar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="completed">Completado</string>
+    <string name="fab_add_game">Añadir juego</string>
+
+    <!-- Messages -->
+    <string name="game_added">¡Juego añadido!</string>
+    <string name="game_updated">Juego actualizado</string>
+    <string name="game_completed_toast">¡Juego marcado como completado! 🎮</string>
+    <string name="empty_list">No hay juegos aquí todavía.\nPulsa + para añadir uno.</string>
+    <string name="error_title_required">El título es obligatorio</string>
+    <string name="add_game">Añadir juego</string>
+    <string name="edit_game">Editar juego</string>
+
+    <!-- Delete dialog -->
+    <string name="delete_title">Eliminar juego</string>
+    <string name="delete_message">¿Eliminar \"%s\"? Esta acción no se puede deshacer.</string>
+    <string name="delete_yes">Eliminar</string>
+
+    <!-- Exit dialog -->
+    <string name="exit_title">Salir</string>
+    <string name="exit_message">¿Seguro que quieres salir de GameHub?</string>
+    <string name="exit_yes">Salir</string>
+
+    <!-- Language -->
+    <string name="select_language">Seleccionar idioma</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_english">English</string>
+    <string name="lang_basque">Euskara</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_desc">Notificaciones de GameHub</string>
+    <string name="notification_title_added">Juego añadido</string>
+    <string name="notification_added_collection">Se ha añadido \"%s\" a tu colección</string>
+    <string name="notification_added_backlog">Se ha añadido \"%s\" a tu backlog</string>
+    <string name="notification_title_completed">¡Juego completado!</string>
+    <string name="notification_completed">Has completado \"%s\". ¡Enhorabuena!</string>
+    <string name="notification_title_export">Exportación completada</string>
+    <string name="notification_exported">Se han exportado %d juegos al fichero</string>
+
+    <!-- Export -->
+    <string name="export_success_title">Exportación exitosa</string>
+    <string name="export_success_message">Se han exportado %d juegos correctamente</string>
+    <string name="export_error">Error al exportar los juegos</string>
+    <string name="export_file_title">Contenido del fichero</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Tus estadísticas</string>
+    <string name="stat_collection">🎮 Colección\n%d juegos</string>
+    <string name="stat_backlog">📋 Backlog\n%d juegos</string>
+    <string name="stat_completed">✅ Completados\n%d juegos</string>
+    <string name="stat_total">📊 Total\n%d juegos</string>
+
+    <!-- Dual panel -->
+    <string name="select_game_to_view">Selecciona un juego para ver sus detalles</string>
+
+    <!-- Search -->
+    <string name="search_hint">Buscar juegos…</string>
+
+    <!-- Share -->
+    <string name="share_text">Estoy jugando a %s en %s. Le doy un %s/10. ¡Os lo recomiendo! #GameHub</string>
+    <string name="share_via">Compartir vía</string>
+
+    <!-- Settings -->
+    <string name="pref_show_rating_title">Mostrar puntuación en lista</string>
+    <string name="pref_show_rating_summary">Muestra la barra de puntuación en las tarjetas</string>
+    <string name="pref_show_developer_title">Mostrar desarrollador en lista</string>
+    <string name="pref_show_developer_summary">Muestra el desarrollador en las tarjetas</string>
+    <string name="pref_category_display">Visualización</string>
+</resources>

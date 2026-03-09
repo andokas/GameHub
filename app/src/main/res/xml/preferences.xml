@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="@string/pref_category_display">
+
+        <SwitchPreferenceCompat
+            android:key="pref_show_rating"
+            android:title="@string/pref_show_rating_title"
+            android:summary="@string/pref_show_rating_summary"
+            android:defaultValue="true"/>
+
+        <SwitchPreferenceCompat
+            android:key="pref_show_developer"
+            android:title="@string/pref_show_developer_title"
+            android:summary="@string/pref_show_developer_summary"
+            android:defaultValue="true"/>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

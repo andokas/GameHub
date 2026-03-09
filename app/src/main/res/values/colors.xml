@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="colorPrimary">#1B3A6B</color>
+    <color name="colorPrimaryDark">#122848</color>
+    <color name="colorPrimaryLight">#2E5BA8</color>
+    <color name="colorAccent">#E8A020</color>
+    <color name="colorAccentDark">#C4861A</color>
+
+    <!-- UI -->
+    <color name="background">#F0F2F5</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="dividerColor">#E0E0E0</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1A1A2E</color>
+    <color name="textSecondary">#6B7280</color>
+
+    <!-- Status -->
+    <color name="collection_color">#2E7D32</color>
+    <color name="backlog_color">#1565C0</color>
+    <color name="completedColor">#2E7D32</color>
+
+    <!-- Rating -->
+    <color name="ratingColor">#E8A020</color>
+
+    <!-- Nav drawer -->
+    <color name="nav_item_text">#1A1A2E</color>
+    <color name="nav_item_icon">#1B3A6B</color>
+    <color name="nav_item_selected_bg">#E8F0FE</color>
+</resources>
